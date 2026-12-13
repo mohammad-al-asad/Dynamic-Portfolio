@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node initiate && node initiate && node app.js"
+    "start": "node initiate && node initiate && node initiate && node app.js"
   },
   "keywords": [],
   "author": "",
